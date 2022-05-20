@@ -1,14 +1,13 @@
-# Build(Ubuntu20.04 only)
-### Required
+# Build(Ubuntu Server20.04 only)
+## Required
 - git  
 
-***
-### Setup
+## Setup
 Please clone the repository.
 ```
 $ git clone https://github.com/shm11C3/strn-backend.git
 ```
-docker & docker-compose will be installed.
+docker & docker-compose will be installed and git will be configured.
 ```
 $ ./init.sh
 ```
