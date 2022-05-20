@@ -1,12 +1,14 @@
-# Build(Ubuntu Server20.04 only)
+# Building a Development Environment
 ## Required
 - git  
+- MySQL database in local environment
 
 ## Setup
 Please clone the repository.
 ```
 $ git clone https://github.com/shm11C3/strn-backend.git
 ```
+**Ubuntu Server only**  
 docker & docker-compose will be installed and git will be configured.
 ```
 $ ./init.sh
@@ -37,4 +39,11 @@ Edit the .env to suit your local environment
 Make DB seed
 ```
 # php artisan db:seed
+```
+
+***
+
+If you want to delete the container completely
+```
+docker-compose down --rmi all --volumes
 ```
