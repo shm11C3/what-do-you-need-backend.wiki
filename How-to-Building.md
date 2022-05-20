@@ -1,5 +1,5 @@
 # Build(Ubuntu20.04 only)
-### required
+### Required
 - git  
 
 ***
