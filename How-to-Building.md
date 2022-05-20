@@ -45,5 +45,5 @@ Make DB seed
 
 If you want to delete the container completely
 ```
-docker-compose down --rmi all --volumes
+$ docker-compose down --rmi all --volumes
 ```
