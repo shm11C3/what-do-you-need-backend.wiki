@@ -47,3 +47,7 @@ If you want to delete the container completely
 ```
 $ docker-compose down --rmi all --volumes
 ```
+
+***
+
+If log permission error occurs, please change the owner of `app/storage` to `www-data`.
