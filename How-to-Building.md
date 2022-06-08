@@ -29,10 +29,11 @@ Setup Laravel
 ```
 # composer install && \
  cp .env.example .env && \
+ cp .env.example .env.testing && \
  php artisan key:generate && \
  php artisan storage:link
 ```
-Edit the .env to suit your local environment
+Edit `.env.testing` & `.env` to suit your local environment
 ```
 # php artisan migrate
 ```
