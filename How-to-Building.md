@@ -2,6 +2,7 @@
 ## Required
 - git  
 - MySQL database in local environment
+- Auth0 account
 
 ## Setup
 Please clone the repository.
