@@ -2,7 +2,7 @@
 ## Required
 - git  
 - MySQL database in local environment
-- Auth0 account
+- Auth0 tenant
 
 ## Setup
 Please clone the repository.
